@@ -1,0 +1,6 @@
+{
+  "name": "EcoCrop AI",
+  "description": "EcoCrop AI - Modern, mobile-first AI agriculture assistant for crop disease detection, weather-based farming guidance, and sustainable agriculture in English & Tamil.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
